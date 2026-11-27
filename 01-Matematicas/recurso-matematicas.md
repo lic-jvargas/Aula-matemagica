@@ -2,7 +2,7 @@
 
 ## Información general
 
-* **Área:** Matemáticas
+* **Área:** Geometría
 * **Grado:** 4.º de primaria
 * **Componente:** Pensamiento métrico y sistemas de medidas
 * **Tema:** Unidades de medida: longitud, peso y masa
